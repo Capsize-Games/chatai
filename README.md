@@ -1,3 +1,9 @@
+> [!IMPORTANT]
+> **Archived Repository — Looking for active development?**
+> This project has been superseded by **UwUChat** (built on the **AIRunner** engine):
+> - **UwUChat App & Desktop:** https://uwuchat.com · https://github.com/Capsize-Games/uwuchat-app
+> - **AIRunner Local Engine:** https://github.com/Capsize-Games/airunner
+
 [![Banner](banner.png)](https://capsizegames.itch.io/chat-ai)
 [![Linux Build](https://github.com/Capsize-Games/chatai/actions/workflows/repository-dispatch.yml/badge.svg)](https://github.com/Capsize-Games/chatai/actions/workflows/repository-dispatch.yml)
 [![Upload Python Package](https://github.com/Capsize-Games/chatai/actions/workflows/python-publish.yml/badge.svg)](https://github.com/Capsize-Games/chatai/actions/workflows/python-publish.yml)
